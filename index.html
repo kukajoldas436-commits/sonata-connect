@@ -183,25 +183,34 @@ function tab(name) {
   screen.style.display = "block";
 
   if (name === "Климат") {
-    content.innerHTML = `
-      <div class="panel">
-        <h2>Климат-контроль</h2>
-        <p>Температура салона</p>
-        <h1 class="red" id="temp-value">${temperature}°C</h1>
+    
+<div class="panel climate-card">
+  <p class="red">SONATA CONNECT</p>
+  <h2>Климат-контроль</h2>
 
-        <div class="grid">
-          <button onclick="changeTemp(-1)">−</button>
-          <button onclick="changeTemp(1)">+</button>
-        </div>
+  <div class="climate-display">
+    <div class="air-icon">❄️</div>
+    <h1 class="red" id="temp-value">${temperature}°C</h1>
+    <p>Температура салона</p>
+  </div>
 
-        <div class="grid">
-          <button onclick="demo('Кондиционер')">❄ Кондиционер</button>
-          <button onclick="demo('Обогрев')">🔥 Обогрев</button>
-        </div>
+  <div class="grid">
+    <button onclick="changeTemp(-1)">−</button>
+    <button onclick="changeTemp(1)">+</button>
+  </div>
 
-        <p class="info">Демонстрационный режим. Реальный климат автомобиля не управляется.</p>
-      </div>
-    `;
+  <div class="grid">
+    <button onclick="demo('Кондиционер')">❄ A/C</button>
+    <button onclick="demo('Обогрев')">🔥 Обогрев</button>
+  </div>
+
+  <div class="info">
+    <p>🌬 Поток воздуха: AUTO</p>
+    <p>🚘 Автомобиль: Hyundai Sonata 2020</p>
+    <p>DEMO — реальные системы автомобиля не подключены.</p>
+  </div>
+</div>
+
   } else {
     const messages = {
       "Главная": "Главный экран Sonata Connect",
