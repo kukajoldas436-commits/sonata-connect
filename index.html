@@ -457,11 +457,39 @@ function tab(name) {
 </div>
 `;
   } else {
-    const messages = {
-      "Главная": "Главный экран Sonata Connect",
-      "Управление": "Управление дверями — DEMO",
-      "Профиль": "Hyundai Sonata 2020 • USA • Base"
-    };
+    
+const messages = {
+  "Главная": "Главный экран Sonata Connect",
+  "Управление": "Панель управления — DEMO",
+  "Профиль": `
+    <div class="profile-card">
+      <h2>HYUNDAI SONATA</h2>
+      <p class="red">2020 • USA • BASE</p>
+      <div class="profile-row">
+        <span>Модель</span>
+        <strong>Sonata</strong>
+      </div>
+      <div class="profile-row">
+        <span>Год выпуска</span>
+        <strong>2020</strong>
+      </div>
+      <div class="profile-row">
+        <span>Рынок</span>
+        <strong>USA</strong>
+      </div>
+      <div class="profile-row">
+        <span>Комплектация</span>
+        <strong>Base</strong>
+      </div>
+      <div class="profile-row">
+        <span>Подключение</span>
+        <strong class="red">DEMO</strong>
+      </div>
+    </div>
+  `
+};
+
+  
 
     content.textContent = messages[name] || name;
   }
