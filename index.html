@@ -953,6 +953,46 @@ text-shadow: 0 0 15px #ff303b88;
   color: #ff303b;
   font-size: 13px;
 }
+  .statistics-card {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+}
+
+.statistics-card h3 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.statistics-grid div {
+  padding: 20px 8px;
+  text-align: center;
+  background: #151010;
+  border: 1px solid #452020;
+  border-radius: 12px;
+}
+
+.statistics-grid strong {
+  display: block;
+  color: #ff303b;
+  font-size: 22px;
+  text-shadow: 0 0 12px #ff303b55;
+}
+
+.statistics-grid small {
+  display: block;
+  color: #aaa;
+  font-size: 9px;
+  margin-top: 9px;
+}
 </style>
 
 </head>
@@ -1324,6 +1364,35 @@ style="width:100%;max-width:420px;border-radius:15px;">
   </div>
 
   <p class="info">DEMO MODE — профиль автомобиля.</p>
+</div>
+  <div class="panel statistics-card">
+  <h3>СТАТИСТИКА АВТОМОБИЛЯ</h3>
+
+  <div class="statistics-grid">
+    <div>
+      <strong>68 420</strong>
+      <small>ОБЩИЙ ПРОБЕГ · КМ</small>
+    </div>
+
+    <div>
+      <strong>8.2</strong>
+      <small>СРЕДНИЙ РАСХОД</small>
+    </div>
+
+    <div>
+      <strong>32</strong>
+      <small>ВРЕМЯ ПОЕЗДКИ · МИН</small>
+    </div>
+
+    <div>
+      <strong>42%</strong>
+      <small>ТОПЛИВО</small>
+    </div>
+  </div>
+
+  <p class="info">
+    DEMO MODE — статистика примерная.
+  </p>
 </div>
 <div class="panel connection-card">
   <h3>SONATA CONNECTION</h3>
