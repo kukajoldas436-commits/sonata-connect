@@ -817,6 +817,36 @@ text-shadow: 0 0 15px #ff303b88;
   font-size: 9px;
   margin-top: 6px;
 }
+  .service-card {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+}
+
+.service-card h3 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.service-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 10px;
+  margin-bottom: 10px;
+  background: #151010;
+  border: 1px solid #452020;
+  border-radius: 12px;
+  font-size: 11px;
+}
+
+.service-item strong {
+  color: #ff303b;
+  white-space: nowrap;
+}
 </style>
 
 </head>
@@ -1097,6 +1127,33 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">
     DEMO MODE — давление примерное, датчики не подключены.
+  </p>
+</div>
+  <div class="panel service-card">
+  <h3>ОБСЛУЖИВАНИЕ АВТОМОБИЛЯ</h3>
+
+  <div class="service-item">
+    <span>🛢️ Замена масла</span>
+    <strong>4 500 км</strong>
+  </div>
+
+  <div class="service-item">
+    <span>🔧 Следующее ТО</span>
+    <strong>5 000 км</strong>
+  </div>
+
+  <div class="service-item">
+    <span>🌬️ Воздушный фильтр</span>
+    <strong>DEMO</strong>
+  </div>
+
+  <div class="service-item">
+    <span>🔋 Аккумулятор</span>
+    <strong>DEMO</strong>
+  </div>
+
+  <p class="info">
+    DEMO MODE — сроки обслуживания примерные.
   </p>
 </div>
 <div class="panel connection-card">
