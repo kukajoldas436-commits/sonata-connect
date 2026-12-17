@@ -685,7 +685,18 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
 <script>
 let temperature = 22;
+window.addEventListener("load", function() {
+  setTimeout(function() {
+    const splash = document.getElementById("splash-screen");
+    splash.style.transition = "opacity 0.8s ease";
+    splash.style.opacity = "0";
 
+    setTimeout(function() {
+      splash.style.display = "none";
+    }, 800);
+
+  }, 3000);
+});
 function tab(name) {
   const title = document.getElementById("screen-title");
   const content = document.getElementById("screen-content");
