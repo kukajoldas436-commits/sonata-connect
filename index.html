@@ -770,6 +770,53 @@ text-shadow: 0 0 15px #ff303b88;
   color: #aaa;
   font-size: 10px;
 }
+  .tpms-card {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+}
+
+.tpms-card h3 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.tpms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.tire {
+  padding: 20px 8px;
+  text-align: center;
+  background: #151010;
+  border: 1px solid #542020;
+  border-radius: 14px;
+}
+
+.tire strong {
+  display: block;
+  color: #ff303b;
+  font-size: 28px;
+  text-shadow: 0 0 12px #ff303b66;
+}
+
+.tire small {
+  display: block;
+  color: #ddd;
+  font-size: 9px;
+  margin-top: 8px;
+}
+
+.tire span {
+  display: block;
+  color: #888;
+  font-size: 9px;
+  margin-top: 6px;
+}
 </style>
 
 </head>
@@ -1018,6 +1065,39 @@ style="width:100%;max-width:420px;border-radius:15px;">
   </div>
 
   <p class="info">DEMO MODE — условный расход за неделю.</p>
+</div>
+  <div class="panel tpms-card">
+  <h3>ДАВЛЕНИЕ В ШИНАХ</h3>
+
+  <div class="tpms-grid">
+    <div class="tire">
+      <strong>2.4</strong>
+      <small>ПЕРЕДНЕЕ ЛЕВОЕ</small>
+      <span>BAR · DEMO</span>
+    </div>
+
+    <div class="tire">
+      <strong>2.4</strong>
+      <small>ПЕРЕДНЕЕ ПРАВОЕ</small>
+      <span>BAR · DEMO</span>
+    </div>
+
+    <div class="tire">
+      <strong>2.3</strong>
+      <small>ЗАДНЕЕ ЛЕВОЕ</small>
+      <span>BAR · DEMO</span>
+    </div>
+
+    <div class="tire">
+      <strong>2.3</strong>
+      <small>ЗАДНЕЕ ПРАВОЕ</small>
+      <span>BAR · DEMO</span>
+    </div>
+  </div>
+
+  <p class="info">
+    DEMO MODE — давление примерное, датчики не подключены.
+  </p>
 </div>
 <div class="panel connection-card">
   <h3>SONATA CONNECTION</h3>
