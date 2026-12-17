@@ -899,6 +899,60 @@ text-shadow: 0 0 15px #ff303b88;
   background: #ff303b;
   box-shadow: 0 0 10px #ff303b;
 }
+  .owner-card {
+  padding: 24px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+  text-align: center;
+}
+
+.owner-card h3 {
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.owner-car-icon {
+  font-size: 65px;
+  margin: 22px 0;
+  filter: drop-shadow(0 0 12px #ff303b66);
+}
+
+.owner-card h2 {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.owner-subtitle {
+  color: #ff303b;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.owner-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.owner-details div {
+  padding: 15px 8px;
+  background: #151010;
+  border: 1px solid #452020;
+  border-radius: 12px;
+}
+
+.owner-details span {
+  display: block;
+  color: #999;
+  font-size: 9px;
+  margin-bottom: 8px;
+}
+
+.owner-details strong {
+  color: #ff303b;
+  font-size: 13px;
+}
 </style>
 
 </head>
@@ -1241,6 +1295,35 @@ style="width:100%;max-width:420px;border-radius:15px;">
   <p class="info">
     DEMO MODE — уведомления не связаны с автомобилем.
   </p>
+</div>
+  <div class="panel owner-card">
+  <h3>ПРОФИЛЬ АВТОМОБИЛЯ</h3>
+
+  <div class="owner-car-icon">🚘</div>
+
+  <h2>HYUNDAI SONATA</h2>
+  <p class="owner-subtitle">2020 · USA · BASE</p>
+
+  <div class="owner-details">
+    <div>
+      <span>МОДЕЛЬНЫЙ ГОД</span>
+      <strong>2020</strong>
+    </div>
+    <div>
+      <span>РЫНОК</span>
+      <strong>USA</strong>
+    </div>
+    <div>
+      <span>КОМПЛЕКТАЦИЯ</span>
+      <strong>BASE</strong>
+    </div>
+    <div>
+      <span>ПОДКЛЮЧЕНИЕ</span>
+      <strong>OFFLINE</strong>
+    </div>
+  </div>
+
+  <p class="info">DEMO MODE — профиль автомобиля.</p>
 </div>
 <div class="panel connection-card">
   <h3>SONATA CONNECTION</h3>
