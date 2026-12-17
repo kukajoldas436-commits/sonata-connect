@@ -219,7 +219,7 @@ function tab(name) {
   screen.style.display = "block";
 
   if (name === "Климат") {
-    
+   content.innerHTML = ` 
 <div class="panel climate-card">
   <p class="red">SONATA CONNECT</p>
   <h2>Климат-контроль</h2>
@@ -246,7 +246,7 @@ function tab(name) {
     <p>DEMO — реальные системы автомобиля не подключены.</p>
   </div>
 </div>
-
+`;
   } else {
     const messages = {
       "Главная": "Главный экран Sonata Connect",
