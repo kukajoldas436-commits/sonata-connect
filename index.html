@@ -74,8 +74,25 @@ button:active{background:#d71920}
 
 .info{color:#aaa;font-size:13px}
 
-footer{text-align:center;color:#666;margin:25px 0;font-size:12px}
-
+ .bottom-menu{
+ position:fixed;
+ bottom:0;
+ left:0;
+ width:100%;
+ display:flex;
+ justify-content:space-around;
+ background:#151515;
+ border-top:1px solid #c71920;
+ padding:10px 2px;
+}
+.bottom-menu button{
+ background:none;
+ border:0;
+ color:white;
+ font-size:12px;
+ padding:8px 4px;
+}
+body{padding-bottom:90px}
 </style>
 
 </head>
@@ -136,9 +153,17 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
 </div>
 
-<footer>SONATA CONNECT © 2026</footer>
+<nav class="bottom-menu">
+  <button onclick="tab('Главная')">⌂<br>Главная</button>
+  <button onclick="tab('Управление')">🚘<br>Управление</button>
+  <button onclick="tab('Климат')">❄<br>Климат</button>
+  <button onclick="tab('Профиль')">⚙<br>Профиль</button>
+</nav>
 
-<script>
+
+function tab(name){
+ alert("Раздел: "+name+"\nСкоро здесь появятся новые функции Sonata Connect.");
+} <script>
 
 function demo(action){
 
