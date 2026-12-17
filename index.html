@@ -407,12 +407,94 @@ button:active {
   font-size: 10px;
   margin-top: 15px;
 }
+  #splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #080808;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.splash-content {
+  color: white;
+  animation: splashAppear 1.2s ease;
+}
+
+.splash-logo {
+  width: 75px;
+  height: 75px;
+  border: 2px solid #ff303b;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 25px;
+  color: #ff303b;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.splash-content h1 {
+  letter-spacing: 5px;
+  font-size: 25px;
+}
+
+.splash-content h2 {
+  color: #ff303b;
+  letter-spacing: 3px;
+  font-size: 17px;
+}
+
+.splash-content p,
+.splash-content small {
+  color: #888;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.splash-loader {
+  width: 130px;
+  height: 3px;
+  background: #292929;
+  margin: 35px auto 20px;
+  overflow: hidden;
+}
+
+.splash-loader::after {
+  content: "";
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: #ff303b;
+  animation: splashLoad 2s infinite;
+}
+
+@keyframes splashLoad {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+
+@keyframes splashAppear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 </style>
 
 </head>
 
 <body>
-
+<div id="splash-screen">
+  <div class="splash-content">
+    <div class="splash-logo">H</div>
+    <h1>HYUNDAI</h1>
+    <h2>SONATA CONNECT</h2>
+    <p>SMART CAR EXPERIENCE</p>
+    <div class="splash-loader"></div>
+    <small>DEMO VERSION</small>
+  </div>
+</div>
 <header>
 
  <div class="logo">SONATA <span>CONNECT</span></div>
