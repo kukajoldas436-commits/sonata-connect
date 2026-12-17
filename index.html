@@ -536,6 +536,50 @@ button:active {
     box-shadow: 0 0 28px #ff303b99;
   }
 }
+  .driving-info {
+  padding: 22px;
+  margin-top: 20px;
+}
+
+.driving-info h3 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.driving-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.driving-grid div {
+  padding: 15px 5px;
+  background: #151010;
+  border: 1px solid #652020;
+  border-radius: 15px;
+}
+
+.driving-grid strong {
+  display: block;
+  color: #ff303b;
+  font-size: 20px;
+}
+
+.driving-grid small {
+  display: block;
+  color: #aaa;
+  font-size: 8px;
+  margin-top: 8px;
+}
+
+.driving-info .info {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 18px;
+}
 </style>
 
 </head>
@@ -613,7 +657,30 @@ style="width:100%;max-width:420px;border-radius:15px;">
 </div>
 
 
+<div class="panel driving-info">
+  <h3>DRIVING INFORMATION</h3>
 
+  <div class="driving-grid">
+    <div>
+      <strong>68 420</strong>
+      <small>ODO · КМ</small>
+    </div>
+
+    <div>
+      <strong>320</strong>
+      <small>ЗАПАС ХОДА · КМ</small>
+    </div>
+
+    <div>
+      <strong>42%</strong>
+      <small>ТОПЛИВО</small>
+    </div>
+  </div>
+
+  <p class="info">
+    DEMO MODE — значения примерные, данные автомобиля недоступны.
+  </p>
+</div>
 <div class="panel car-status">
   <h3>СОСТОЯНИЕ АВТОМОБИЛЯ</h3>
 
