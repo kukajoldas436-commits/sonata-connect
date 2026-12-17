@@ -162,8 +162,19 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
 
 function tab(name){
- alert("Раздел: "+name+"\nСкоро здесь появятся новые функции Sonata Connect.");
-} <script>
+ if(name==="Управление"){
+  alert("SONATA CONNECT\n\n🔓 Открыть двери\n🔒 Закрыть двери\n⏻ Запуск двигателя\n\nДемонстрационный режим");
+ }
+ else if(name==="Климат"){
+  alert("Климат-контроль\n\nДемонстрационный режим");
+ }
+ else if(name==="Профиль"){
+  alert("HYUNDAI SONATA 2020\nРынок: USA\nКомплектация: Base");
+ }
+ else{
+  location.reload();
+ }
+}
 
 function demo(action){
 
