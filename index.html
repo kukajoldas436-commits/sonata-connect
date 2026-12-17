@@ -160,22 +160,19 @@ style="width:100%;max-width:420px;border-radius:15px;">
   <button onclick="tab('Профиль')">⚙<br>Профиль</button>
 </nav>
 
-
-function tab(name){
- if(name==="Управление"){
-  alert("SONATA CONNECT\n\n🔓 Открыть двери\n🔒 Закрыть двери\n⏻ Запуск двигателя\n\nДемонстрационный режим");
- }
- else if(name==="Климат"){
-  alert("Климат-контроль\n\nДемонстрационный режим");
- }
- else if(name==="Профиль"){
-  alert("HYUNDAI SONATA 2020\nРынок: USA\nКомплектация: Base");
- }
- else{
-  location.reload();
- }
+<script> function tab(name){
+  if(name==="Управление"){
+    alert("Управление автомобилем — демо-режим");
+  } else if(name==="Климат"){
+    alert("Климат-контроль — демо-режим");
+  } else if(name==="Профиль"){
+    alert("Hyundai Sonata 2020 — USA Base");
+  } else {
+    location.reload();
+  }
 }
 
-function demo(action){
+
+function demo(action){</script>
 
  alert(action+" — демонстрационный режим. Автомобиль не подключён.");
