@@ -37,12 +37,37 @@ header {
 }
 
 .car {
-  margin-top: 15px;
-  background: linear-gradient(145deg, #1b1b1b, #080808);
-  border: 1px solid #6d1717;
+  position: relative;
+  margin-top: 25px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    #351010 0%,
+    #151010 48%,
+    #080808 100%
+  );
+  border: 1px solid #662020;
   border-radius: 25px;
-  box-shadow: 0 0 25px #7c101033;
+  padding: 25px 10px;
+  box-shadow:
+    0 0 20px #ff101033,
+    inset 0 0 30px #ff101015;
   overflow: hidden;
+}
+
+.car img {
+  width: 100%;
+  max-width: 420px;
+  object-fit: contain;
+  filter: contrast(1.12);
+  position: relative;
+  z-index: 1;
+}
+
+.car h2,
+.car p {
+  position: relative;
+  z-index: 2;
 }
 
 .car img {
