@@ -229,6 +229,35 @@ button:active {
   box-shadow: 0 0 22px #ff202055;
 }
 
+.bottom-menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 5px;
+  background: #090909ee;
+  border-top: 1px solid #75151b;
+  backdrop-filter: blur(15px);
+}
+
+.bottom-menu button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 65px;
+}
+
+.bottom-menu button span {
+  font-size: 23px;
+  color: #ff303b;
+}
+
+.bottom-menu button small {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #bbb;
+}
+
 </style>
 
 </head>
@@ -364,11 +393,27 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
 </div>
 
+
 <nav class="bottom-menu">
-  <button onclick="tab('Главная')">⌂<br>Главная</button>
-  <button onclick="tab('Управление')">🚘<br>Управление</button>
-  <button onclick="tab('Климат')">❄<br>Климат</button>
-  <button onclick="tab('Профиль')">⚙<br>Профиль</button>
+  <button onclick="tab('Главная')">
+    <span>⌂</span>
+    <small>ГЛАВНАЯ</small>
+  </button>
+
+  <button onclick="tab('Управление')">
+    <span>🚘</span>
+    <small>АВТО</small>
+  </button>
+
+  <button onclick="tab('Климат')">
+    <span>❄</span>
+    <small>КЛИМАТ</small>
+  </button>
+
+  <button onclick="tab('Профиль')">
+    <span>⚙</span>
+    <small>ПРОФИЛЬ</small>
+  </button>
 </nav>
 
 <script> 
