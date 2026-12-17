@@ -6,71 +6,75 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Sonata Connect</title>
 
 <style>
 
-body {
+*{box-sizing:border-box}
 
-  margin: 0;
+body{
 
-  font-family: Arial, sans-serif;
+ margin:0;background:#090909;color:white;
 
-  background: #10141c;
-
-  color: white;
-
-  text-align: center;
+ font-family:Arial,sans-serif;padding:22px;
 
 }
 
-header { padding: 25px; }
+header{display:flex;justify-content:space-between;align-items:center}
 
-h1 { color: #55aaff; }
+.logo{font-size:22px;font-weight:900;letter-spacing:2px}
 
-.car {
+.logo span{color:#f22}
 
-  margin: 20px auto;
+.status{color:#aaa;font-size:12px}
 
-  font-size: 85px;
+.car{
 
-}
+ margin-top:35px;text-align:center;
 
-.panel {
+ background:linear-gradient(145deg,#252525,#090909);
 
-  margin: 20px;
-
-  padding: 20px;
-
-  background: #202938;
-
-  border-radius: 18px;
+ border:1px solid #333;border-radius:22px;padding:25px 10px;
 
 }
 
-button {
+.car img{width:100%;max-width:420px;object-fit:contain}
 
-  width: 42%;
+.car h2{letter-spacing:2px}
 
-  margin: 8px;
+.red{color:#ff3030}
 
-  padding: 16px;
+.panel{
 
-  border: 0;
+ margin-top:22px;padding:20px;
 
-  border-radius: 12px;
+ background:#171717;border:1px solid #303030;
 
-  background: #287bd1;
-
-  color: white;
-
-  font-size: 16px;
+ border-radius:20px;
 
 }
 
-.status { color: #8ee6a0; }
+h3{margin-top:0}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+button{
+
+ background:#252525;color:white;border:1px solid #444;
+
+ border-radius:14px;padding:18px 8px;font-size:15px;
+
+}
+
+button:active{background:#d71920}
+
+.primary{background:#c71920;border:0}
+
+.info{color:#aaa;font-size:13px}
+
+footer{text-align:center;color:#666;margin:25px 0;font-size:12px}
 
 </style>
 
@@ -80,32 +84,60 @@ button {
 
 <header>
 
-<h1>SONATA CONNECT</h1>
+ <div class="logo">SONATA <span>CONNECT</span></div>
 
-<p>Hyundai Sonata 2020</p>
+ <div class="status">● DEMO MODE</div>
 
 </header>
 
-<div class="car">🚘</div>
+<div class="car">
 
-<div class="panel">
+ <div style="font-size:85px">🚘</div>
 
-<h2>Управление автомобилем</h2>
+ <h2>HYUNDAI SONATA</h2>
 
-<button onclick="alert('Демо: команда открыть двери')">Открыть</button>
+ <p class="red">2020 • USA • BASE</p>
 
-<button onclick="alert('Демо: команда закрыть двери')">Закрыть</button>
-
-<button onclick="alert('Демо: запуск двигателя недоступен')">Запуск</button>
-
-<button onclick="alert('Демо: климат недоступен')">Климат</button>
+ <p class="info">Ваш автомобиль</p>
 
 </div>
 
 <div class="panel">
 
-<h3>Состояние автомобиля</h3>
+ <h3>Управление</h3>
 
-<p class="status">Демонстрационный режим</p>
+ <div class="grid">
 
-<p>Связь с автомобилем не подключена</p>
+  <button onclick="demo('Открытие дверей')">🔓 Открыть</button>
+
+  <button onclick="demo('Закрытие дверей')">🔒 Закрыть</button>
+
+  <button class="primary" onclick="demo('Запуск двигателя')">⏻ Запуск</button>
+
+  <button onclick="demo('Климат-контроль')">❄ Климат</button>
+
+ </div>
+
+</div>
+
+<div class="panel">
+
+ <h3>Состояние автомобиля</h3>
+
+ <p>🔋 Аккумулятор <span class="red">—</span></p>
+
+ <p>⛽ Топливо <span class="red">—</span></p>
+
+ <p>🚗 Двигатель <span class="red">Не подключён</span></p>
+
+ <p class="info">Данные автомобиля пока недоступны</p>
+
+</div>
+
+<footer>SONATA CONNECT © 2026</footer>
+
+<script>
+
+function demo(action){
+
+ alert(action+" — демонстрационный режим. Автомобиль не подключён.");
