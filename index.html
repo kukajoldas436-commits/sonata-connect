@@ -334,8 +334,12 @@ button:active {
   padding: 22px;
   margin-top: 20px;
   text-align: center;
+  transition: box-shadow 0.5s ease;
 }
 
+.connection-card.active {
+  box-shadow: 0 0 25px rgba(255, 48, 59, 0.45);
+}
 .connection-card h3 {
   letter-spacing: 2px;
   font-size: 15px;
@@ -368,11 +372,7 @@ button:active {
   font-size: 10px;
   margin-top: 15px;
 }
-.connection-card {
-  padding: 22px;
-  margin-top: 20px;
-  text-align: center;
-}
+
 
 .connection-card h3 {
   letter-spacing: 2px;
