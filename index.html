@@ -128,6 +128,39 @@ button:active {
   color: #aaa;
 }
 
+.security-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 20px 10px;
+  padding: 13px;
+  border: 1px solid #16a765;
+  border-radius: 40px;
+  background: #101b14;
+  box-shadow: 0 0 18px #00cc6630;
+}
+
+.shield {
+  font-size: 27px;
+  color: #39e88b;
+}
+
+.security-status strong,
+.security-status small {
+  display: block;
+}
+
+.security-status strong {
+  font-size: 17px;
+}
+
+.security-status small {
+  color: #999;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
 </style>
 
 </head>
@@ -171,6 +204,14 @@ button:active {
 </div>
 
 <div class="car">
+
+<div class="security-status">
+  <span class="shield">✓</span>
+  <div>
+    <strong>DEMO MODE</strong>
+    <small>HYUNDAI SONATA 2020</small>
+  </div>
+</div>
 
 <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
 
