@@ -513,6 +513,29 @@ button:active {
 .digital-key .connection-dot {
   flex-shrink: 0;
 }
+  .digital-key-icon {
+  font-size: 55px;
+  text-align: center;
+  margin: 25px auto;
+  width: 95px;
+  height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #250d0d;
+  border: 1px solid #ff303b;
+  animation: keyGlow 2s infinite;
+}
+
+@keyframes keyGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px #ff303b33;
+  }
+  50% {
+    box-shadow: 0 0 28px #ff303b99;
+  }
+}
 </style>
 
 </head>
@@ -641,9 +664,9 @@ style="width:100%;max-width:420px;border-radius:15px;">
 <div class="panel digital-key">
   <h3>ЦИФРОВОЙ КЛЮЧ</h3>
 
-  <div style="font-size:50px; text-align:center; margin:20px;">
-    🔑
-  </div>
+  <div class="digital-key-icon">
+  🔑
+</div>
 
   <h2 style="text-align:center;">HYUNDAI SONATA</h2>
   <p class="red" style="text-align:center;">2020 • USA • BASE</p>
