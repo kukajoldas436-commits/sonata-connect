@@ -288,6 +288,48 @@ button:active {
   color: white;
 }
 
+.car-status {
+  padding: 20px;
+  margin-top: 22px;
+}
+
+.car-status h3 {
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 5px;
+  background: linear-gradient(145deg, #252020, #101010);
+  border: 1px solid #632020;
+  border-radius: 17px;
+}
+
+.status-item span {
+  font-size: 25px;
+}
+
+.status-item strong {
+  font-size: 19px;
+}
+
+.status-item small {
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
 </style>
 
 </head>
@@ -353,42 +395,55 @@ style="width:100%;max-width:420px;border-radius:15px;">
 </div>
 
 
-<div class="panel control-panel">
-  <h3>УПРАВЛЕНИЕ SONATA</h3>
 
-  <div class="round-controls">
+<div class="panel car-status">
+  <h3>СОСТОЯНИЕ АВТОМОБИЛЯ</h3>
 
-    <button onclick="demo('Открытие дверей')">
-      <span>🔓</span>
-      <small>ОТКРЫТЬ</small>
-    </button>
+  <div class="status-grid">
 
-    <button onclick="demo('Закрытие дверей')">
-      <span>🔒</span>
-      <small>ЗАКРЫТЬ</small>
-    </button>
+    <div class="status-item">
+      <span>🔋</span>
+      <strong>12.4 V</strong>
+      <small>АККУМУЛЯТОР</small>
+    </div>
 
-    <button class="start-button" onclick="demo('Запуск двигателя')">
-      <span>⏻</span>
-      <small>ЗАПУСК</small>
-    </button>
+    <div class="status-item">
+      <span>⛽</span>
+      <strong>42%</strong>
+      <small>ТОПЛИВО</small>
+    </div>
 
-    <button onclick="tab('Климат')">
-      <span>❄️</span>
-      <small>КЛИМАТ</small>
-    </button>
+    <div class="status-item">
+      <span>🌡</span>
+      <strong>76°C</strong>
+      <small>ТЕМПЕРАТУРА</small>
+    </div>
 
-    <button onclick="demo('Свет')">
-      <span>💡</span>
-      <small>СВЕТ</small>
-    </button>
+    <div class="status-item">
+      <span>🚪</span>
+      <strong class="red">DEMO</strong>
+      <small>ДВЕРИ</small>
+    </div>
 
-    <button onclick="demo('Багажник')">
-      <span>🚘</span>
-      <small>БАГАЖНИК</small>
-    </button>
+    <div class="status-item">
+      <span>🔐</span>
+      <strong class="red">DEMO</strong>
+      <small>ОХРАНА</small>
+    </div>
+
+    <div class="status-item">
+      <span>📡</span>
+      <strong class="red">OFFLINE</strong>
+      <small>ПОДКЛЮЧЕНИЕ</small>
+    </div>
 
   </div>
+
+  <p class="info">
+    DEMO MODE — показатели примерные, автомобиль не подключён.
+  </p>
+</div>
+
 
   <p class="info">Все команды — демонстрационный режим.</p>
 </div>
