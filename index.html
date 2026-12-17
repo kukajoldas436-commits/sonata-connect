@@ -1030,20 +1030,17 @@ text-shadow: 0 0 15px #ff303b88;
 }
 
 .vehicle-body {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 150px;
-  background: linear-gradient(90deg, #351010, #171717, #351010);
-  border-left: 2px solid #ff303b;
-  border-right: 2px solid #ff303b;
+  <div class="vehicle-side">
+  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
+  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
+</div>
 }
 
 .vehicle-side {
-  display: flex;
-  flex-direction: column;
-  gap: 35px;
-  padding: 10px;
+<div class="vehicle-side">
+  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
+  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
+</div>
 }
 
 .vehicle-side span {
@@ -1061,6 +1058,20 @@ text-shadow: 0 0 15px #ff303b88;
 .vehicle-center small {
   color: #aaa;
   font-size: 9px;
+}
+  .door-status {
+  background: #251010;
+  border: 1px solid #ff303b;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.door-status.active {
+  background: #ff303b;
+  box-shadow: 0 0 18px #ff303b;
 }
 </style>
 
