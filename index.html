@@ -423,17 +423,11 @@ button:active {
   animation: splashAppear 1.2s ease;
 }
 
-.splash-logo {
-  width: 75px;
-  height: 75px;
-  border: 2px solid #ff303b;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  margin: 0 auto 25px;
-  color: #ff303b;
-  font-size: 38px;
-  font-weight: bold;
+.splash-logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
 }
 
 .splash-content h1 {
@@ -488,15 +482,11 @@ button:active {
 <div id="splash-screen">
   <div class="splash-content">
    <div class="splash-logo">
-  .splash-logo img {
-  width: 55px;
-  height: 55px;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-}
+  <img
     src="https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai_symbol.svg"
     alt="Hyundai"
   >
+</div>
 </div>
     <div class="splash-loader"></div>
     <small>DEMO VERSION</small>
