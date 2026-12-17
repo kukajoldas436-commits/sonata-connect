@@ -123,13 +123,33 @@ button:active {
   left: 0;
   width: 100%;
   z-index: 999;
-  background: #080808ee;
-  border-top: 1px solid #6d1717;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 5px;
+  background: #090909ee;
+  border-top: 1px solid #75151b;
   backdrop-filter: blur(15px);
-  padding: 12px 2px;
 }
+
 .bottom-menu button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 65px;
   color: #aaa;
+}
+
+.bottom-menu button span {
+  font-size: 23px;
+  color: #ff303b;
+}
+
+.bottom-menu button small {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #bbb;
 }
 
 .red {
@@ -251,6 +271,11 @@ button:active {
 }
 
 .bottom-menu {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -266,6 +291,7 @@ button:active {
   align-items: center;
   gap: 5px;
   min-width: 65px;
+  color: #aaa;
 }
 
 .bottom-menu button span {
