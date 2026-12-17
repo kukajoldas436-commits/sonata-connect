@@ -1722,6 +1722,15 @@ function checkConnection() {
 function demo(action) {
   alert(action + " — демонстрационный режим. Автомобиль не подключён.");
 }
+  function toggleDoor(button) {
+  button.classList.toggle("active");
+
+  if (button.classList.contains("active")) {
+    button.textContent = "🔓";
+  } else {
+    button.textContent = "🚪";
+  }
+}
 </script
 </body>
 </html> 
