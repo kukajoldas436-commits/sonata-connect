@@ -993,6 +993,75 @@ text-shadow: 0 0 15px #ff303b88;
   font-size: 9px;
   margin-top: 9px;
 }
+  .vehicle-map {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+  text-align: center;
+}
+
+.vehicle-map h3 {
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.vehicle-top {
+  width: 230px;
+  margin: auto;
+}
+
+.vehicle-front,
+.vehicle-rear {
+  padding: 12px;
+  background: #251010;
+  border: 1px solid #ff303b;
+  color: #ff6068;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.vehicle-front {
+  border-radius: 45px 45px 8px 8px;
+}
+
+.vehicle-rear {
+  border-radius: 8px 8px 25px 25px;
+}
+
+.vehicle-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 150px;
+  background: linear-gradient(90deg, #351010, #171717, #351010);
+  border-left: 2px solid #ff303b;
+  border-right: 2px solid #ff303b;
+}
+
+.vehicle-side {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 10px;
+}
+
+.vehicle-side span {
+  font-size: 22px;
+  color: #ff303b;
+}
+
+.vehicle-center strong {
+  display: block;
+  color: #ff303b;
+  letter-spacing: 3px;
+  font-size: 17px;
+}
+
+.vehicle-center small {
+  color: #aaa;
+  font-size: 9px;
+}
 </style>
 
 </head>
@@ -1392,6 +1461,36 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">
     DEMO MODE — статистика примерная.
+  </p>
+</div>
+  <div class="panel vehicle-map">
+  <h3>СХЕМА АВТОМОБИЛЯ</h3>
+
+  <div class="vehicle-top">
+    <div class="vehicle-front">КАПОТ</div>
+
+    <div class="vehicle-body">
+      <div class="vehicle-side">
+        <span>🚪</span>
+        <span>🚪</span>
+      </div>
+
+      <div class="vehicle-center">
+        <strong>SONATA</strong>
+        <small>2020 · DEMO</small>
+      </div>
+
+      <div class="vehicle-side">
+        <span>🚪</span>
+        <span>🚪</span>
+      </div>
+    </div>
+
+    <div class="vehicle-rear">БАГАЖНИК</div>
+  </div>
+
+  <p class="info">
+    DEMO MODE — состояние дверей не считывается с автомобиля.
   </p>
 </div>
 <div class="panel connection-card">
