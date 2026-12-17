@@ -330,6 +330,45 @@ button:active {
   letter-spacing: 1px;
 }
 
+.connection-card {
+  padding: 22px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.connection-card h3 {
+  letter-spacing: 2px;
+  font-size: 15px;
+}
+
+.connection-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.connection-dot {
+  width: 12px;
+  height: 12px;
+  background: #ff303b;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #ff303b;
+}
+
+.connection-card button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+}
+
+.connection-note {
+  color: #888;
+  font-size: 10px;
+  margin-top: 15px;
+}
+
 </style>
 
 </head>
@@ -446,6 +485,28 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
 
   <p class="info">Все команды — демонстрационный режим.</p>
+</div>
+
+<div class="panel connection-card">
+  <h3>SONATA CONNECTION</h3>
+
+  <div class="connection-indicator">
+    <span class="connection-dot"></span>
+    <strong id="connection-status">НЕ ПОДКЛЮЧЕНО</strong>
+  </div>
+
+  <p class="info" id="connection-info">
+    Автомобиль пока работает в DEMO MODE
+  </p>
+
+  <button class="primary" onclick="checkConnection()">
+    📡 ПРОВЕРИТЬ СОЕДИНЕНИЕ
+  </button>
+
+  <p class="connection-note">
+    Проверка демонстрационного интерфейса.
+    Реальное подключение не выполняется.
+  </p>
 </div>
 
 
@@ -617,6 +678,14 @@ if (name === "Профиль" || name === "Управление") {
 function changeTemp(value) {
   temperature = Math.max(16, Math.min(30, temperature + value));
   document.getElementById("temp-value").textContent = temperature + "°C";
+}
+
+function checkConnection() {
+  const status = document.getElementById("connection-status");
+  const info = document.getElementById("connection-info");
+
+  status.textContent = "DEMO MODE";
+  info.textContent = "Интерфейс работает. Автомобиль не подключён.";
 }
 
 function demo(action) {
