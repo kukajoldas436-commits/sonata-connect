@@ -654,8 +654,8 @@ button:active {
   display: block;
   color: #ff303b;
   font-size: 28px;
+  text-shadow: 0 0 15px #ff303b88;
 }
-text-shadow: 0 0 15px #ff303b88;
 .engine-temperature small {
   color: #aaa;
   font-size: 10px;
@@ -1051,17 +1051,20 @@ text-shadow: 0 0 15px #ff303b88;
 }
 
 .vehicle-body {
-  <div class="vehicle-side">
-  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
-  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
-</div>
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 150px;
+  background: linear-gradient(90deg, #351010, #171717, #351010);
+  border-left: 2px solid #ff303b;
+  border-right: 2px solid #ff303b;
 }
 
 .vehicle-side {
-<div class="vehicle-side">
-  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
-  <button class="door-status" onclick="toggleDoor(this)">🚪</button>
-</div>
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 10px;
 }
 
 .vehicle-side span {
@@ -1799,7 +1802,6 @@ function tab(name) {
 
   title.textContent = name;
   screen.style.display = "block";
-
   if (name === "Климат") {
     content.innerHTML = `
       <div class="panel climate-card">
@@ -1822,6 +1824,8 @@ function tab(name) {
           <p>🌬 Поток воздуха: AUTO</p>
           <p>🚘 Hyundai Sonata 2020</p>
           <p>DEMO — автомобиль не подключён.</p>
+            </div>
+      </div>
     `;
   } else {
     
@@ -1945,8 +1949,8 @@ function demo(action) {
   document.getElementById("drive-current").textContent =
     button.textContent;
 }
-</script
+</script>
 </body>
-</html> 
+</html>
 
 
