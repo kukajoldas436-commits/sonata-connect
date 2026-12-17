@@ -580,6 +580,20 @@ button:active {
   font-size: 10px;
   margin-top: 18px;
 }
+  .driving-info {
+  animation: drivingAppear 1s ease both;
+}
+
+@keyframes drivingAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 </style>
 
 </head>
@@ -750,7 +764,25 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">Все команды — демонстрационный режим.</p>
 </div>
+<div class="panel engine-card">
+  <h3>СОСТОЯНИЕ ДВИГАТЕЛЯ</h3>
 
+  <div class="engine-icon">🚗</div>
+
+  <div class="engine-status">
+    <span class="connection-dot"></span>
+    <strong>ENGINE — OFFLINE</strong>
+  </div>
+
+  <div class="engine-temperature">
+    <strong>76°C</strong>
+    <small>ТЕМПЕРАТУРА · DEMO</small>
+  </div>
+
+  <p class="info">
+    Двигатель не подключён. Показатели демонстрационные.
+  </p>
+</div>
 <div class="panel connection-card">
   <h3>SONATA CONNECTION</h3>
 
