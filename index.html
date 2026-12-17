@@ -138,7 +138,10 @@ style="width:100%;max-width:420px;border-radius:15px;">
  </div>
 
 </div>
-
+<div class="panel" id="extra-screen" style="display:none">
+  <h2 id="screen-title">Главная</h2>
+  <p id="screen-content" class="red"></p>
+</div>
 <div class="panel">
 
  <h3>Состояние автомобиля</h3>
@@ -161,15 +164,17 @@ style="width:100%;max-width:420px;border-radius:15px;">
 </nav>
 
 <script> function tab(name){
-  if(name==="Управление"){
-    alert("Управление автомобилем — демо-режим");
-  } else if(name==="Климат"){
-    alert("Климат-контроль — демо-режим");
-  } else if(name==="Профиль"){
-    alert("Hyundai Sonata 2020 — USA Base");
-  } else {
-    location.reload();
-  }
+  const messages = {
+    "Главная": "Главный экран Sonata Connect",
+    "Управление": "Управление дверями — DEMO",
+    "Климат": "Климат-контроль — DEMO",
+    "Профиль": "Hyundai Sonata 2020 • USA • Base"
+  };
+
+  document.getElementById("screen-title").textContent = name;
+  document.getElementById("screen-content").textContent = messages[name];
+
+  document.getElementById("extra-screen").style.display = "block";
 }
 
 function demo(action){
