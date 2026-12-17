@@ -639,6 +639,39 @@ text-shadow: 0 0 15px #ff303b88;
   color: #aaa;
   font-size: 10px;
 }
+  .trips-card {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+}
+
+.trips-card h3 {
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.trip-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 10px;
+  margin-bottom: 10px;
+  background: #151010;
+  border: 1px solid #452020;
+  border-radius: 12px;
+}
+
+.trip-item strong {
+  color: #ccc;
+  font-size: 12px;
+}
+
+.trip-item span {
+  color: #ff303b;
+  font-weight: bold;
+  font-size: 13px;
+}
 </style>
 
 </head>
@@ -826,6 +859,28 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">
     Двигатель не подключён. Показатели демонстрационные.
+  </p>
+</div>
+  <div class="panel trips-card">
+  <h3>ИСТОРИЯ ПОЕЗДОК</h3>
+
+  <div class="trip-item">
+    <strong>Последняя поездка</strong>
+    <span>18.5 км</span>
+  </div>
+
+  <div class="trip-item">
+    <strong>Средний расход</strong>
+    <span>8.2 л / 100 км</span>
+  </div>
+
+  <div class="trip-item">
+    <strong>Время в пути</strong>
+    <span>32 мин</span>
+  </div>
+
+  <p class="info">
+    DEMO MODE — данные примерные.
   </p>
 </div>
 <div class="panel connection-card">
