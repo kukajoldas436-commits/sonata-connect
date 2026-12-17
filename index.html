@@ -447,6 +447,8 @@ style="width:100%;max-width:420px;border-radius:15px;">
 </nav>
 
 <script> 
+
+<script>
 let temperature = 22;
 
 function tab(name) {
@@ -458,73 +460,66 @@ function tab(name) {
   screen.style.display = "block";
 
   if (name === "Климат") {
-   content.innerHTML = ` 
-<div class="panel climate-card">
-  <p class="red">SONATA CONNECT</p>
-  <h2>Климат-контроль</h2>
-
-  <div class="climate-display">
-    <div class="air-icon">❄️</div>
-    <h1 class="red" id="temp-value">${temperature}°C</h1>
-    <p>Температура салона</p>
-  </div>
-
-  <div class="grid">
-    <button onclick="changeTemp(-1)">−</button>
-    <button onclick="changeTemp(1)">+</button>
-  </div>
-
-  <div class="grid">
-    <button onclick="demo('Кондиционер')">❄ A/C</button>
-    <button onclick="demo('Обогрев')">🔥 Обогрев</button>
-  </div>
-
-  <div class="info">
-    <p>🌬 Поток воздуха: AUTO</p>
-    <p>🚘 Автомобиль: Hyundai Sonata 2020</p>
-    <p>DEMO — реальные системы автомобиля не подключены.</p>
-  </div>
-</div>
-`;
+    content.innerHTML = `
+      <div class="panel climate-card">
+        <p class="red">SONATA CONNECT</p>
+        <h2>Климат-контроль</h2>
+        <div class="climate-display">
+          <div class="air-icon">❄️</div>
+          <h1 class="red" id="temp-value">${temperature}°C</h1>
+          <p>Температура салона</p>
+        </div>
+        <div class="grid">
+          <button onclick="changeTemp(-1)">−</button>
+          <button onclick="changeTemp(1)">+</button>
+        </div>
+        <div class="grid">
+          <button onclick="demo('Кондиционер')">❄ A/C</button>
+          <button onclick="demo('Обогрев')">🔥 Обогрев</button>
+        </div>
+        <div class="info">
+          <p>🌬 Поток воздуха: AUTO</p>
+          <p>🚘 Hyundai Sonata 2020</p>
+          <p>DEMO — автомобиль не подключён.</p>
+        </div>
+      </div>
+    `;
   } else {
-    
-const messages = {
-  "Главная": "Главный экран Sonata Connect",
-  "Управление": "Панель управления — DEMO",
-  "Профиль": `
-    <div class="profile-card">
-      <h2>HYUNDAI SONATA</h2>
-      <p class="red">2020 • USA • BASE</p>
-      <div class="profile-row">
-        <span>Модель</span>
-        <strong>Sonata</strong>
-      </div>
-      <div class="profile-row">
-        <span>Год выпуска</span>
-        <strong>2020</strong>
-      </div>
-      <div class="profile-row">
-        <span>Рынок</span>
-        <strong>USA</strong>
-      </div>
-      <div class="profile-row">
-        <span>Комплектация</span>
-        <strong>Base</strong>
-      </div>
-      <div class="profile-row">
-        <span>Подключение</span>
-        <strong class="red">DEMO</strong>
-      </div>
-    </div>
-  `
-};
+    const messages = {
+      "Главная": "Главный экран Sonata Connect",
+      "Управление": "Панель управления — DEMO",
+      "Профиль": `
+        <div class="profile-card">
+          <h2>HYUNDAI SONATA</h2>
+          <p class="red">2020 • USA • BASE</p>
+          <div class="profile-row">
+            <span>Модель</span>
+            <strong>Sonata</strong>
+          </div>
+          <div class="profile-row">
+            <span>Год выпуска</span>
+            <strong>2020</strong>
+          </div>
+          <div class="profile-row">
+            <span>Рынок</span>
+            <strong>USA</strong>
+          </div>
+          <div class="profile-row">
+            <span>Комплектация</span>
+            <strong>Base</strong>
+          </div>
+          <div class="profile-row">
+            <span>Подключение</span>
+            <strong class="red">DEMO</strong>
+      `
+    };
 
-  
-
-    content.textContent = if (name === "Профиль") {
-  content.innerHTML = messages[name];
-} else {
-  content.textContent = messages[name] || name;
+    if (name === "Профиль") {
+      content.innerHTML = messages[name];
+    } else {
+      content.textContent = messages[name] || name;
+    }
+  }
 }
 
 function changeTemp(value) {
@@ -532,9 +527,9 @@ function changeTemp(value) {
   document.getElementById("temp-value").textContent = temperature + "°C";
 }
 
-function demo(action){
-  alert(action+" — демонстрационный режим. Автомобиль не подключён.");
- }
+function demo(action) {
+  alert(action + " — демонстрационный режим. Автомобиль не подключён.");
+}
 </script>
 </body>
 </html> 
