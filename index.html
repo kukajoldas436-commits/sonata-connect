@@ -487,10 +487,17 @@ button:active {
 <body>
 <div id="splash-screen">
   <div class="splash-content">
-    <div class="splash-logo">H</div>
-    <h1>HYUNDAI</h1>
-    <h2>SONATA CONNECT</h2>
-    <p>SMART CAR EXPERIENCE</p>
+   <div class="splash-logo">
+  .splash-logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai_symbol.svg"
+    alt="Hyundai"
+  >
+</div>
     <div class="splash-loader"></div>
     <small>DEMO VERSION</small>
   </div>
