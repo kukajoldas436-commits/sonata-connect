@@ -721,9 +721,12 @@ function changeTemp(value) {
 function checkConnection() {
   const status = document.getElementById("connection-status");
   const info = document.getElementById("connection-info");
+  const card = document.querySelector(".connection-card");
 
   status.textContent = "DEMO MODE";
   info.textContent = "Интерфейс работает. Автомобиль не подключён.";
+
+  card.classList.add("active");
 }
 
 function demo(action) {
