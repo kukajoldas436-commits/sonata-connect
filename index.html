@@ -1146,6 +1146,64 @@ text-shadow: 0 0 15px #ff303b88;
 .security-row strong {
   color: #ff303b;
 }
+  .drive-modes {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+  text-align: center;
+}
+
+.drive-modes h3 {
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.drive-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.drive-options button {
+  padding: 14px 5px;
+  background: #151010;
+  border: 1px solid #652020;
+  border-radius: 10px;
+  color: #aaa;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.drive-options button.selected {
+  background: #ff303b;
+  color: white;
+  box-shadow: 0 0 15px #ff303b77;
+}
+
+.drive-current {
+  margin-top: 22px;
+  padding: 18px;
+  background: #190d0d;
+  border: 1px solid #542020;
+  border-radius: 12px;
+}
+
+.drive-current strong,
+.drive-current small {
+  display: block;
+}
+
+.drive-current strong {
+  color: #ff303b;
+  font-size: 23px;
+}
+
+.drive-current small {
+  color: #999;
+  font-size: 9px;
+  margin-top: 8px;
+}
 </style>
 
 </head>
@@ -1603,6 +1661,24 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">
     DEMO MODE — охрана и замки не подключены.
+  </p>
+</div>
+  <div class="panel drive-modes">
+  <h3>DRIVE MODES</h3>
+
+  <div class="drive-options">
+    <button onclick="selectDrive(this)">ECO</button>
+    <button class="selected" onclick="selectDrive(this)">NORMAL</button>
+    <button onclick="selectDrive(this)">SPORT</button>
+  </div>
+
+  <div class="drive-current">
+    <strong id="drive-current">NORMAL</strong>
+    <small>ТЕКУЩИЙ РЕЖИМ · DEMO</small>
+  </div>
+
+  <p class="info">
+    DEMO MODE — режимы не влияют на автомобиль.
   </p>
 </div>
 <div class="panel connection-card">
