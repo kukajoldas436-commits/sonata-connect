@@ -171,19 +171,53 @@ style="width:100%;max-width:420px;border-radius:15px;">
   <button onclick="tab('Профиль')">⚙<br>Профиль</button>
 </nav>
 
-<script> function tab(name){
-  const messages = {
-    "Главная": "Главный экран Sonata Connect",
-    "Управление": "Управление дверями — DEMO",
-    "Климат": "Климат-контроль — DEMO",
-    "Профиль": "Hyundai Sonata 2020 • USA • Base"
-  };
+<script> 
+let temperature = 22;
 
-  document.getElementById("screen-title").textContent = name;
-  document.getElementById("screen-content").textContent = messages[name];
+function tab(name) {
+  const title = document.getElementById("screen-title");
+  const content = document.getElementById("screen-content");
+  const screen = document.getElementById("extra-screen");
 
-  document.getElementById("extra-screen").style.display = "block";
+  title.textContent = name;
+  screen.style.display = "block";
+
+  if (name === "Климат") {
+    content.innerHTML = `
+      <div class="panel">
+        <h2>Климат-контроль</h2>
+        <p>Температура салона</p>
+        <h1 class="red" id="temp-value">${temperature}°C</h1>
+
+        <div class="grid">
+          <button onclick="changeTemp(-1)">−</button>
+          <button onclick="changeTemp(1)">+</button>
+        </div>
+
+        <div class="grid">
+          <button onclick="demo('Кондиционер')">❄ Кондиционер</button>
+          <button onclick="demo('Обогрев')">🔥 Обогрев</button>
+        </div>
+
+        <p class="info">Демонстрационный режим. Реальный климат автомобиля не управляется.</p>
+      </div>
+    `;
+  } else {
+    const messages = {
+      "Главная": "Главный экран Sonata Connect",
+      "Управление": "Управление дверями — DEMO",
+      "Профиль": "Hyundai Sonata 2020 • USA • Base"
+    };
+
+    content.textContent = messages[name] || name;
+  }
 }
+
+function changeTemp(value) {
+  temperature = Math.max(16, Math.min(30, temperature + value));
+  document.getElementById("temp-value").textContent = temperature + "°C";
+}
+
 
 function demo(action){
   alert(action+" — демонстрационный режим. Автомобиль не подключён.");
