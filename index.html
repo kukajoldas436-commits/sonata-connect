@@ -1908,6 +1908,16 @@ function demo(action) {
     button.textContent = "🚪";
   }
 }
+  function selectDrive(button) {
+  const buttons = document.querySelectorAll(".drive-options button");
+
+  buttons.forEach(item => item.classList.remove("selected"));
+
+  button.classList.add("selected");
+
+  document.getElementById("drive-current").textContent =
+    button.textContent;
+}
 </script
 </body>
 </html> 
