@@ -482,45 +482,82 @@ function tab(name) {
           <p>DEMO — автомобиль не подключён.</p>
     `;
   } else {
-    const messages = {
-      "Главная": "Главный экран Sonata Connect",
-      "Управление": `
-  <div class="profile-card">
-    <h2>МОЯ SONATA</h2>
-    <p class="red">HYUNDAI SONATA • 2020</p>
+    
+const messages = {
+  "Главная": "Главный экран Sonata Connect",
 
-    <div class="profile-row">
-      <span>Двери</span>
-      <strong class="red">DEMO</strong>
+  "Управление": `
+    <div class="profile-card">
+      <h2>МОЯ SONATA</h2>
+      <p class="red">HYUNDAI SONATA • 2020</p>
+
+      <div class="profile-row">
+        <span>Двери</span>
+        <strong class="red">DEMO</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Двигатель</span>
+        <strong>Не подключён</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Багажник</span>
+        <strong>DEMO</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Сигнализация</span>
+        <strong class="red">DEMO</strong>
+      </div>
+
+      <p class="info">
+        Информация отображается в демонстрационном режиме.
+      </p>
     </div>
+  `,
 
-    <div class="profile-row">
-      <span>Двигатель</span>
-      <strong>Не подключён</strong>
+  "Профиль": `
+    <div class="profile-card">
+      <h2>HYUNDAI SONATA</h2>
+      <p class="red">2020 • USA • BASE</p>
+
+      <div class="profile-row">
+        <span>Модель</span>
+        <strong>Sonata</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Год выпуска</span>
+        <strong>2020</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Рынок</span>
+        <strong>USA</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Комплектация</span>
+        <strong>Base</strong>
+      </div>
+
+      <div class="profile-row">
+        <span>Подключение</span>
+        <strong class="red">DEMO</strong>
+      </div>
     </div>
+  `
+};
 
-    <div class="profile-row">
-      <span>Багажник</span>
-      <strong>DEMO</strong>
-    </div>
-
-    <div class="profile-row">
-      <span>Сигнализация</span>
-      <strong class="red">DEMO</strong>
-    </div>
-
-    <p class="info">
-      Информация отображается в демонстрационном режиме.
-    </p>
-  </div>
-`,
-    if (name === "Профиль" || name === "Управление") {
+if (name === "Профиль" || name === "Управление") {
   content.innerHTML = messages[name];
 } else {
   content.textContent = messages[name] || name;
 }
   }
 }
+
 
 function changeTemp(value) {
   temperature = Math.max(16, Math.min(30, temperature + value));
