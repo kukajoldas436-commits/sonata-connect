@@ -1860,8 +1860,15 @@ function tab(name) {
   } else {
     
 const messages = {
-  "Главная": "Главный экран Sonata Connect",
-
+"Главная": `
+  <div class="grid">
+    <button onclick="demo('Открыть двери')">🔓 Открыть двери</button>
+    <button onclick="demo('Закрыть двери')">🔒 Закрыть двери</button>
+    <button class="primary" onclick="demo('Запуск двигателя')">⏻ Запуск двигателя</button>
+    <button onclick="tab('Климат')">❄ Климат</button>
+  </div>
+  <p class="info">Все команды работают в демонстрационном режиме.</p>
+`,
   "Управление": `
     <div class="profile-card">
       <h2>МОЯ SONATA</h2>
@@ -1926,11 +1933,7 @@ const messages = {
   `
 };
 
-if (name === "Профиль" || name === "Управление") {
-  content.innerHTML = messages[name];
-} else {
-  content.textContent = messages[name] || name;
-}
+content.innerHTML = messages[name] || name;
   }
     setTimeout(() => {
     screen.scrollIntoView({
