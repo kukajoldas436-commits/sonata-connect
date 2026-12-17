@@ -1898,6 +1898,12 @@ if (name === "Профиль" || name === "Управление") {
   content.textContent = messages[name] || name;
 }
   }
+    setTimeout(() => {
+    screen.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }, 100);
 }
 
 
