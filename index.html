@@ -672,6 +672,59 @@ text-shadow: 0 0 15px #ff303b88;
   font-weight: bold;
   font-size: 13px;
 }
+  .fuel-card {
+  padding: 22px;
+  margin-top: 20px;
+  border: 1px solid #792020;
+  text-align: center;
+}
+
+.fuel-card h3 {
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.fuel-main {
+  margin: 25px 0;
+}
+
+.fuel-main strong {
+  display: block;
+  color: #ff303b;
+  font-size: 48px;
+  text-shadow: 0 0 15px #ff303b66;
+}
+
+.fuel-main span {
+  color: #aaa;
+  font-size: 11px;
+}
+
+.fuel-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.fuel-details div {
+  padding: 16px 5px;
+  background: #151010;
+  border: 1px solid #452020;
+  border-radius: 12px;
+}
+
+.fuel-details strong {
+  display: block;
+  color: #ff303b;
+  font-size: 18px;
+}
+
+.fuel-details small {
+  display: block;
+  color: #aaa;
+  font-size: 9px;
+  margin-top: 8px;
+}
 </style>
 
 </head>
@@ -881,6 +934,29 @@ style="width:100%;max-width:420px;border-radius:15px;">
 
   <p class="info">
     DEMO MODE — данные примерные.
+  </p>
+</div>
+  <div class="panel fuel-card">
+  <h3>РАСХОД ТОПЛИВА</h3>
+
+  <div class="fuel-main">
+    <strong>8.2</strong>
+    <span>Л / 100 КМ</span>
+  </div>
+
+  <div class="fuel-details">
+    <div>
+      <strong>42%</strong>
+      <small>УРОВЕНЬ ТОПЛИВА</small>
+    </div>
+    <div>
+      <strong>320 KM</strong>
+      <small>ЗАПАС ХОДА</small>
+    </div>
+  </div>
+
+  <p class="info">
+    DEMO MODE — показатели примерные.
   </p>
 </div>
 <div class="panel connection-card">
