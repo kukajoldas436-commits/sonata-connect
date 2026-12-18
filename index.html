@@ -15,13 +15,20 @@
 }
 
 body {
-  background: radial-gradient(ellipse at 50% 20%, #281010, #090909 65%);
-  color: white;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 35%, #241010 0%, #090909 65%);
+  color: #fff;
   font-family: Arial, sans-serif;
-  padding: 20px 15px 110px;
+  padding: 22px 16px 110px;
 }
 
-header {
+.app {
+  max-width: 480px;
+  margin: auto;
+}
+
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -30,170 +37,191 @@ header {
 
 .logo {
   font-size: 21px;
-  font-weight: bold;
+  font-weight: 800;
   letter-spacing: 2px;
 }
 
 .logo span {
-  color: #ff303b;
+  color: #ed2929;
 }
 
-.demo {
-  color: #ff4545;
-  font-size: 10px;
-  letter-spacing: 1px;
-}
-
-h3 {
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-bottom: 18px;
-}
-
-.info {
+.subtitle {
   color: #888;
   font-size: 10px;
-  text-align: center;
-  line-height: 1.6;
-  margin-top: 15px;
-}
-
-.red {
-  color: #ff303b;
-}
-
-/* ДАТЧИКИ */
-
-.sensors {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-  margin-bottom: 22px;
-}
-
-.sensor {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 1px solid #85252b;
-  background: linear-gradient(145deg, #292020, #0b0909);
-  box-shadow: 0 0 15px #ff303b22;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-
-.sensor span {
-  font-size: 20px;
-  color: #ff303b;
-}
-
-.sensor strong {
-  font-size: 13px;
-  margin: 5px 0;
-}
-
-.sensor small {
-  color: #aaa;
-  font-size: 7px;
-}
-
-/* ОХРАНА */
-
-.security-status {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  background: #101b14;
-  border: 1px solid #168a55;
-  border-radius: 30px;
-  padding: 13px;
-  margin-bottom: 18px;
-}
-
-.shield {
-  font-size: 27px;
-  color: #39e88b;
-}
-
-.security-status strong,
-.security-status small {
-  display: block;
-}
-
-.security-status small {
-  color: #888;
-  font-size: 9px;
-  margin-top: 4px;
-}
-
-/* ГЛАВНАЯ МАШИНА */
-
-.car {
-  background: radial-gradient(ellipse, #421616, #100b0b 75%);
-  border: 1px solid #722329;
-  border-radius: 25px;
-  padding: 18px 12px;
-  text-align: center;
-  box-shadow: 0 0 25px #ff303b22;
-  overflow: hidden;
-}
-
-.car img {
-  width: 100%;
-  max-height: 330px;
-  object-fit: contain;
-  border-radius: 14px;
-  display: block;
-  margin: 0 auto;
-}
-
-.car h2 {
-  font-size: 20px;
   letter-spacing: 2px;
-  margin-top: 15px;
+  margin-top: 5px;
 }
 
-.car p {
-  margin-top: 7px;
+.connection {
+  color: #62d68a;
+  font-size: 11px;
+  border: 1px solid #245c38;
+  padding: 8px 11px;
+  border-radius: 20px;
+}
+
+.connection::before {
+  content: "● ";
+}
+
+.vehicle-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.vehicle-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.vehicle-year {
+  color: #888;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.vehicle-status {
+  color: #62d68a;
   font-size: 11px;
 }
 
-/* КАРТОЧКИ */
-
-.panel {
-  background: linear-gradient(145deg, #202020, #0b0b0b);
-  border: 1px solid #532326;
-  border-radius: 20px;
-  padding: 20px;
-  margin-top: 18px;
-  box-shadow: 0 8px 20px #0008;
-}
-
-.grid {
+.stats {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-bottom: 15px;
 }
 
-.status-item {
-  background: #171111;
-  border: 1px solid #492326;
-  border-radius: 14px;
-  padding: 17px 5px;
+.stat {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 13px;
+  padding: 13px 5px;
   text-align: center;
 }
 
-.status-item span {
-  font-size: 24px;
+.stat strong {
+  display: block;
+  font-size: 17px;
+  margin-bottom: 5px;
 }
 
-.status-item strong,
-.status-item small {
+.stat small {
+  color: #888;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.car-stage {
+  height: 260px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px 0 15px;
+  overflow: hidden;
+}
+
+.car-ring {
+  position: absolute;
+  width: 260px;
+  height: 90px;
+  border: 2px solid rgba(239,35,35,.7);
+  border-radius: 50%;
+  transform: perspective(180px) rotateX(60deg);
+  box-shadow:
+    0 0 15px #f02020,
+    0 0 45px rgba(239,35,35,.55),
+    inset 0 0 20px rgba(239,35,35,.4);
+  bottom: 25px;
+}
+
+.car-glow {
+  position: absolute;
+  width: 240px;
+  height: 65px;
+  background: rgba(220,20,20,.18);
+  filter: blur(30px);
+  border-radius: 50%;
+  bottom: 42px;
+}
+
+.car-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 420px;
+  max-height: 235px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 16px rgba(0,0,0,.8));
+}
+
+.section-title {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #888;
+  margin: 22px 0 13px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.control {
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.06);
+  color: white;
+  border-radius: 15px;
+  padding: 17px 5px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 11px;
+  transition: .2s;
+}
+
+.control:active {
+  transform: scale(.96);
+  background: rgba(220,30,30,.2);
+}
+
+.control .symbol {
   display: block;
-  margin-top: 8px;
+  font-size: 25px;
+  margin-bottom: 9px;
+}
+
+.control.primary {
+  background: linear-gradient(145deg,#c91d1d,#741010);
+  border-color: #ef3838;
+}
+
+.panel {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 16px;
+  padding: 16px;
+  margin-top: 13px;
+}
+
+.panel h3 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
 .status-item strong {
@@ -202,235 +230,52 @@ h3 {
 
 .status-item small {
   font-size: 9px;
-  color: #999;
+  color: #888;
 }
 
-/* КНОПКИ */
-
-button {
-  color: white;
-  background: linear-gradient(145deg, #302020, #111);
-  border: 1px solid #783034;
-  border-radius: 15px;
-  padding: 15px 8px;
-  font-size: 12px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: .2s;
-}
-
-button:active {
-  transform: scale(.96);
-  background: #8b1821;
-}
-
-.primary {
-  background: linear-gradient(145deg, #f32b37, #780b13);
-  border: 1px solid #ff5960;
-  box-shadow: 0 0 18px #ff303b44;
-}
-
-.controls {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 15px;
-}
-
-.control {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-
-.control span {
-  font-size: 25px;
-}
-
-.control small {
-  font-size: 8px;
-}
-
-.start-button {
-  background: radial-gradient(#e62a35, #690b12);
-  border: 2px solid #ff555d;
-  box-shadow: 0 0 25px #ff303b66;
-}
-
-/* ИНФОРМАЦИЯ */
-
-.row-item {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 14px 5px;
-  border-bottom: 1px solid #333;
-  font-size: 12px;
-}
-
-.row-item strong {
-  color: #ff454d;
-  text-align: right;
-}
-
-.chart {
-  height: 130px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-around;
-  gap: 10px;
-  border-bottom: 1px solid #722329;
-  padding: 10px;
-}
-
-.chart div {
-  width: 20px;
-  background: linear-gradient(to top, #86121a, #ff3944);
-  border-radius: 5px 5px 0 0;
-}
-
-.chart-labels {
-  display: flex;
-  justify-content: space-around;
-  color: #aaa;
-  font-size: 9px;
-  margin-top: 8px;
-}
-
-/* СХЕМА МАШИНЫ */
-
-.vehicle {
-  max-width: 240px;
-  margin: auto;
-}
-
-.vehicle-part {
-  width: 100%;
-  padding: 13px;
-  background: #251010;
-  color: #ff626a;
-}
-
-.vehicle-body {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 145px;
-  border-left: 2px solid #ff303b;
-  border-right: 2px solid #ff303b;
-  background: linear-gradient(90deg, #351010, #151515, #351010);
-  padding: 8px;
-}
-
-.vehicle-side {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-}
-
-.vehicle-side button {
-  padding: 10px 7px;
-}
-
-.vehicle-center {
+.demo-note {
+  color: #d99b52;
+  font-size: 10px;
   text-align: center;
-  color: #ff303b;
-  font-size: 14px;
-  letter-spacing: 2px;
+  margin-top: 18px;
 }
 
-/* КЛИМАТ */
-
-.climate-display {
-  text-align: center;
-  padding: 25px;
-  background: #160d0d;
-  border-radius: 18px;
-  margin-bottom: 15px;
-}
-
-.climate-display h1 {
-  font-size: 50px;
-  color: #ff303b;
-  margin: 12px;
-}
-
-.climate-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-}
-
-.climate-buttons button {
-  width: 65px;
-  height: 65px;
-  font-size: 28px;
-  border-radius: 50%;
-}
-
-/* ЭКРАНЫ */
-
-#extra-screen {
-  display: none;
-}
-
-.back-button {
-  margin-bottom: 15px;
-  color: #ff555d;
-}
-
-.bottom-menu {
+.bottom-nav {
   position: fixed;
   bottom: 0;
   left: 0;
   width: 100%;
-  z-index: 100;
+  background: rgba(12,12,12,.96);
+  border-top: 1px solid #292929;
   display: flex;
   justify-content: space-around;
-  background: #090909ee;
-  border-top: 1px solid #792329;
-  backdrop-filter: blur(15px);
-  padding: 10px 3px;
+  padding: 13px 5px calc(13px + env(safe-area-inset-bottom));
+  z-index: 10;
 }
 
-.bottom-menu button {
-  background: none;
-  border: none;
-  box-shadow: none;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-  min-width: 65px;
-  padding: 5px;
+.nav-item {
+  color: #777;
+  font-size: 10px;
+  text-align: center;
+  cursor: pointer;
 }
 
-.bottom-menu span {
-  font-size: 22px;
-  color: #ff303b;
+.nav-item span {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
 }
 
-.bottom-menu small {
-  color: #bbb;
-  font-size: 8px;
+.nav-item.active {
+  color: #ed3030;
 }
 
-@media(max-width:360px) {
-  body {
-    padding-left: 10px;
-    padding-right: 10px;
+@media (max-width: 360px) {
+  .car-stage {
+    height: 220px;
   }
-
-  .sensor small {
-    font-size: 6px;
-  }
-
-  .sensor strong {
-    font-size: 11px;
+  .car-image {
+    max-height: 200px;
   }
 }
 </style>
@@ -438,278 +283,146 @@ button:active {
 
 <body>
 
-<header>
-  <div class="logo">SONATA <span>CONNECT</span></div>
-  <div class="demo">● DEMO MODE</div>
-</header>
+<div class="app">
 
-<!-- ГЛАВНЫЙ ЭКРАН -->
-
-<div id="main-screen">
-
-  <div class="sensors">
-    <div class="sensor">
-      <span>▣</span>
-      <strong>12.4 V</strong>
-      <small>АКБ</small>
+  <header class="header">
+    <div>
+      <div class="logo">SONATA <span>CONNECT</span></div>
+      <div class="subtitle">SMART VEHICLE CONTROL</div>
     </div>
-    <div class="sensor">
-      <span>♨</span>
-      <strong>76°C</strong>
+    <div class="connection">DEMO MODE</div>
+  </header>
+
+  <div class="vehicle-info">
+    <div>
+      <div class="vehicle-name">Hyundai Sonata</div>
+      <div class="vehicle-year">2020 · USA · BASE</div>
+    </div>
+    <div class="vehicle-status">● На парковке</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>12.4 V</strong>
+      <small>АККУМУЛЯТОР</small>
+    </div>
+    <div class="stat">
+      <strong>24°C</strong>
       <small>ТЕМПЕРАТУРА</small>
     </div>
-    <div class="sensor">
-      <span>⛽</span>
-      <strong>42%</strong>
+    <div class="stat">
+      <strong>75%</strong>
       <small>ТОПЛИВО</small>
     </div>
-    <div class="sensor">
-      <span>◉</span>
-      <strong>DEMO</strong>
-      <small>СИГНАЛ</small>
-    </div>
   </div>
 
-  <div class="security-status">
-    <span class="shield">✓</span>
-    <div>
-      <strong>ОХРАНА · DEMO</strong>
-      <small>HYUNDAI SONATA 2020</small>
-    </div>
+  <div class="car-stage">
+    <div class="car-glow"></div>
+    <div class="car-ring"></div>
+    <img
+      class="car-image"
+      src="./sonata-photo-cutout-optimized.png"
+      alt="Hyundai Sonata"
+    >
   </div>
 
-  <div class="car">
-    <img src="./sonata-main.jpg" alt="Моя Hyundai Sonata 2020">
-    <h2>HYUNDAI SONATA</h2>
-    <p class="red">2020 · USA · BASE</p>
-    <p>МОЙ АВТОМОБИЛЬ</p>
+  <div class="section-title">УПРАВЛЕНИЕ АВТОМОБИЛЕМ</div>
+
+  <div class="controls">
+    <button class="control" onclick="carAction('Закрыть двери')">
+      <span class="symbol">🔒</span>
+      ЗАКРЫТЬ
+    </button>
+
+    <button class="control primary" onclick="carAction('Автозапуск')">
+      <span class="symbol">⚡</span>
+      АВТОЗАПУСК
+    </button>
+
+    <button class="control" onclick="carAction('Открыть двери')">
+      <span class="symbol">🔓</span>
+      ОТКРЫТЬ
+    </button>
   </div>
 
   <div class="panel">
     <h3>СОСТОЯНИЕ АВТОМОБИЛЯ</h3>
-    <div class="grid">
+    <div class="status-grid">
       <div class="status-item">
-        <span>🔋</span>
-        <strong>12.4 V</strong>
+        <strong>🔋 12.4 V</strong>
         <small>АККУМУЛЯТОР</small>
       </div>
       <div class="status-item">
-        <span>⛽</span>
-        <strong>42%</strong>
-        <small>ТОПЛИВО</small>
+        <strong>🛡️ Активна</strong>
+        <small>ОХРАНА · ДЕМО</small>
       </div>
       <div class="status-item">
-        <span>🌡</span>
-        <strong>76°C</strong>
-        <small>ТЕМПЕРАТУРА</small>
+        <strong>🚪 Закрыты</strong>
+        <small>ДВЕРИ · ДЕМО</small>
       </div>
       <div class="status-item">
-        <span>📡</span>
-        <strong>OFFLINE</strong>
-        <small>СОЕДИНЕНИЕ</small>
+        <strong>🅿️ P</strong>
+        <small>КОРОБКА ПЕРЕДАЧ</small>
       </div>
     </div>
-    <p class="info">DEMO MODE · Данные примерные.</p>
   </div>
 
   <div class="panel">
-    <h3>УПРАВЛЕНИЕ АВТОМОБИЛЕМ</h3>
+    <h3>ДОПОЛНИТЕЛЬНЫЕ ФУНКЦИИ</h3>
     <div class="controls">
-      <button class="control" onclick="demo('Открыть двери')">
-        <span>🔓</span><small>ОТКРЫТЬ</small>
+      <button class="control" onclick="carAction('Климат-контроль')">
+        <span class="symbol">❄️</span>
+        КЛИМАТ
       </button>
-      <button class="control" onclick="demo('Закрыть двери')">
-        <span>🔒</span><small>ЗАКРЫТЬ</small>
+      <button class="control" onclick="carAction('Поиск автомобиля')">
+        <span class="symbol">📍</span>
+        НАЙТИ АВТО
       </button>
-      <button class="control" onclick="demo('Багажник')">
-        <span>🚘</span><small>БАГАЖНИК</small>
+      <button class="control" onclick="carAction('Сигнал')">
+        <span class="symbol">📢</span>
+        СИГНАЛ
       </button>
-      <button class="control" onclick="demo('Сигнал')">
-        <span>📢</span><small>СИГНАЛ</small>
-      </button>
-      <button class="control start-button" onclick="demo('Автозапуск')">
-        <span>⏻</span><small>ЗАПУСК</small>
-      </button>
-      <button class="control" onclick="demo('Фары')">
-        <span>💡</span><small>ФАРЫ</small>
-      </button>
-    </div>
-    <p class="info">Все команды демонстрационные. Машина не подключена.</p>
-  </div>
-
-  <div class="panel">
-    <h3>СХЕМА АВТОМОБИЛЯ</h3>
-    <div class="vehicle">
-      <button class="vehicle-part" onclick="togglePart(this)">КАПОТ</button>
-      <div class="vehicle-body">
-        <div class="vehicle-side">
-          <button onclick="togglePart(this)">🚪</button>
-          <button onclick="togglePart(this)">🚪</button>
-        </div>
-        <div class="vehicle-center">SONATA</div>
-        <div class="vehicle-side">
-          <button onclick="togglePart(this)">🚪</button>
-          <button onclick="togglePart(this)">🚪</button>
-        </div>
-      </div>
-      <button class="vehicle-part" onclick="togglePart(this)">БАГАЖНИК</button>
-    </div>
-    <p class="info">Нажимай на элементы схемы для демонстрации.</p>
-  </div>
-
-  <div class="panel">
-    <h3>ИНФОРМАЦИЯ О ПОЕЗДКАХ</h3>
-    <div class="row-item"><span>Пробег</span><strong>68 420 км</strong></div>
-    <div class="row-item"><span>Средний расход</span><strong>8.2 л / 100 км</strong></div>
-    <div class="row-item"><span>Запас хода</span><strong>320 км</strong></div>
-    <p class="info">Демонстрационные значения.</p>
-  </div>
-
-  <div class="panel">
-    <h3>РАСХОД ТОПЛИВА</h3>
-    <div class="chart">
-      <div style="height:45%"></div>
-      <div style="height:65%"></div>
-      <div style="height:38%"></div>
-      <div style="height:80%"></div>
-      <div style="height:55%"></div>
-      <div style="height:30%"></div>
-      <div style="height:50%"></div>
-    </div>
-    <div class="chart-labels">
-      <span>ПН</span><span>ВТ</span><span>СР</span>
-      <span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span>
     </div>
   </div>
 
-  <div class="panel">
-    <h3>ДАВЛЕНИЕ В ШИНАХ</h3>
-    <div class="grid">
-      <div class="status-item"><strong>2.4</strong><small>ПЕРЕДНЕЕ ЛЕВОЕ · BAR</small></div>
-      <div class="status-item"><strong>2.4</strong><small>ПЕРЕДНЕЕ ПРАВОЕ · BAR</small></div>
-      <div class="status-item"><strong>2.3</strong><small>ЗАДНЕЕ ЛЕВОЕ · BAR</small></div>
-      <div class="status-item"><strong>2.3</strong><small>ЗАДНЕЕ ПРАВОЕ · BAR</small></div>
-    </div>
-    <p class="info">DEMO MODE · Датчики не подключены.</p>
+  <div class="demo-note">
+    DEMO MODE · Автомобиль не подключён к приложению
   </div>
 
 </div>
 
-<!-- ДОПОЛНИТЕЛЬНЫЕ ЭКРАНЫ -->
-
-<div id="extra-screen">
-  <button class="back-button" onclick="tab('Главная')">← НА ГЛАВНУЮ</button>
-  <div id="screen-content"></div>
-</div>
-
-<nav class="bottom-menu">
-  <button onclick="tab('Главная')">
-    <span>⌂</span><small>ГЛАВНАЯ</small>
-  </button>
-  <button onclick="tab('Управление')">
-    <span>🚘</span><small>АВТО</small>
-  </button>
-  <button onclick="tab('Климат')">
-    <span>❄</span><small>КЛИМАТ</small>
-  </button>
-  <button onclick="tab('Профиль')">
-    <span>⚙</span><small>ПРОФИЛЬ</small>
-  </button>
+<nav class="bottom-nav">
+  <div class="nav-item active" onclick="selectTab(this,'Главная')">
+    <span>⌂</span>Главная
+  </div>
+  <div class="nav-item" onclick="selectTab(this,'История')">
+    <span>◷</span>История
+  </div>
+  <div class="nav-item" onclick="selectTab(this,'Карта')">
+    <span>⌖</span>Карта
+  </div>
+  <div class="nav-item" onclick="selectTab(this,'Ещё')">
+    <span>☰</span>Ещё
+  </div>
 </nav>
 
 <script>
-let temperature = 22;
-
-function demo(action) {
-  alert(action + " — DEMO MODE. Автомобиль не подключён.");
+function carAction(action) {
+  alert(action + " — демонстрационный режим. Автомобиль не подключён.");
 }
 
-function togglePart(button) {
-  button.classList.toggle("primary");
-}
+function selectTab(element, tab) {
+  document.querySelectorAll('.nav-item').forEach(item => {
+    item.classList.remove('active');
+  });
 
-function tab(name) {
-  const main = document.getElementById("main-screen");
-  const extra = document.getElementById("extra-screen");
-  const content = document.getElementById("screen-content");
+  element.classList.add('active');
 
-  if (name === "Главная") {
-    main.style.display = "block";
-    extra.style.display = "none";
-    window.scrollTo({top: 0, behavior: "smooth"});
-    return;
+  if (tab !== 'Главная') {
+    alert(tab + " — раздел демонстрационной версии.");
   }
-
-  main.style.display = "none";
-  extra.style.display = "block";
-
-  if (name === "Климат") {
-    content.innerHTML = `
-      <div class="panel">
-        <h3>КЛИМАТ-КОНТРОЛЬ</h3>
-        <div class="climate-display">
-          <div style="font-size:40px">❄️</div>
-          <h1 id="temp-value">${temperature}°C</h1>
-          <p>ТЕМПЕРАТУРА САЛОНА · DEMO</p>
-        </div>
-        <div class="climate-buttons">
-          <button onclick="changeTemp(-1)">−</button>
-          <button onclick="changeTemp(1)">+</button>
-        </div>
-        <div class="grid" style="margin-top:20px">
-          <button onclick="demo('Кондиционер')">❄ A/C</button>
-          <button onclick="demo('Обогрев')">🔥 ОБОГРЕВ</button>
-          <button onclick="demo('Вентиляция')">🌬 ВЕНТИЛЯЦИЯ</button>
-          <button onclick="demo('AUTO')">AUTO</button>
-        </div>
-        <p class="info">Климат работает только в демонстрационном режиме.</p>
-      </div>`;
-  }
-
-  if (name === "Управление") {
-    content.innerHTML = `
-      <div class="panel">
-        <h3>УПРАВЛЕНИЕ SONATA</h3>
-        <div class="grid">
-          <button onclick="demo('Открыть двери')">🔓 ОТКРЫТЬ ДВЕРИ</button>
-          <button onclick="demo('Закрыть двери')">🔒 ЗАКРЫТЬ ДВЕРИ</button>
-          <button onclick="demo('Запуск двигателя')">⏻ ЗАПУСК</button>
-          <button onclick="demo('Багажник')">🚘 БАГАЖНИК</button>
-          <button onclick="demo('Сигнал')">📢 СИГНАЛ</button>
-          <button onclick="demo('Фары')">💡 ФАРЫ</button>
-        </div>
-        <p class="info">Команды не отправляются автомобилю.</p>
-      </div>`;
-  }
-
-  if (name === "Профиль") {
-    content.innerHTML = `
-      <div class="panel">
-        <h3>ПРОФИЛЬ АВТОМОБИЛЯ</h3>
-        <div class="car">
-          <img src="./sonata-main.jpg" alt="Hyundai Sonata">
-          <h2>HYUNDAI SONATA</h2>
-          <p class="red">2020 · USA · BASE</p>
-        </div>
-        <div class="row-item"><span>Модель</span><strong>Sonata</strong></div>
-        <div class="row-item"><span>Год</span><strong>2020</strong></div>
-        <div class="row-item"><span>Рынок</span><strong>USA</strong></div>
-        <div class="row-item"><span>Комплектация</span><strong>BASE</strong></div>
-        <div class="row-item"><span>Подключение</span><strong>OFFLINE</strong></div>
-        <p class="info">SONATA CONNECT · DEMO VERSION</p>
-      </div>`;
-  }
-
-  window.scrollTo({top: 0, behavior: "smooth"});
-}
-
-function changeTemp(value) {
-  temperature = Math.max(16, Math.min(30, temperature + value));
-  const display = document.getElementById("temp-value");
-  if (display) display.textContent = temperature + "°C";
 }
 </script>
 
 </body>
 </html>
-
