@@ -120,8 +120,7 @@ body {
 
 .car-area {
   position: relative;
-  filter: drop-shadow(0 0 22px rgba(255, 0, 25, 0.25));
-  height: 260px;
+  height: 290px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -131,38 +130,38 @@ body {
 .car-area::before {
   content: "";
   position: absolute;
-  width: 94%;
-  height: 105px;
-  bottom: 20px;
+  width: 88%;
+  height: 115px;
+  bottom: 25px;
   border: 2px solid #ff2020;
   border-radius: 50%;
-  transform: perspective(150px) rotateX(55deg);
+  transform: perspective(250px) rotateX(55deg);
   box-shadow:
     0 0 12px red,
-    0 0 25px #ff1010,
+    0 0 30px #ff1010,
     0 0 45px #a90000;
 }
 
 .car-area::after {
   content: "";
   position: absolute;
-  width: 70%;
-  height: 45px;
-  bottom: 48px;
+  width: 76%;
+  height: 50px;
+  bottom: 38px;
   background: #d50000;
   filter: blur(35px);
-  opacity: .35;
+  opacity: .4;
 }
 
 .car-photo {
   position: relative;
   z-index: 2;
-  width: 78%;
-  height: 210px;
+  width: 80%;
+  height: 230px;
   object-fit: contain;
   object-position: center;
   border-radius: 12px;
-  transform: translateY(-5px);
+  transform: translateY(8px);
   filter:
     brightness(1.12)
     contrast(1.15)
